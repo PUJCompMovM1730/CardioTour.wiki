@@ -24,7 +24,8 @@
 ## Juan Felipe Chaparro Quintero ([felipechaparro](https://github.com/felipechaparro))
 
   ### Descripción:
->
+>Estudiante de Ingeniería de Sistemas e Ingenieria Industrial
+>Énfasis en Construcción de Software y Logística
 ---
 
 
