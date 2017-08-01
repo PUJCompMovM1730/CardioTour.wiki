@@ -1,6 +1,6 @@
 # Nombre grupo: PECU inc.
 
-# Nombre proyecto: Cardio tour
+# Nombre proyecto: CardioTour
 
 # Integrantes
 
