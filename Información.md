@@ -25,7 +25,6 @@
 
   ### Descripción:
 >Estudiante de Ingeniería de Sistemas e Ingenieria Industrial.
-
 >Énfasis en Construcción de Software y Logística
 ---
 
