@@ -9,7 +9,7 @@
 <img src="https://image.ibb.co/jZgKxQ/3_Editar_Perfil.png" height="640" width="328" >
 <h2>Historial de Ruta<h2>
 <img src="https://image.ibb.co/b5HgBk/6_Historial_de_Ruta.png" height="640" width="328" >
-<h2>Buscar Amigos - Agregar Amigos - Eliminar Amigos - Enviar Mensaje<h2>
+<h3>Buscar Amigos / Agregar Amigos / Eliminar Amigos / Enviar Mensaje<h3>
 <img src="https://image.ibb.co/dpfOP5/4_A_adir_Amigo_Eliminar_Amigo_Enviar_Mensaje.png" height="640" width="328" >
 <h2>Home / Compartir Imagen / Redes Sociales<h2>
 <img src="https://image.ibb.co/hecgBk/7_Ver_Perfil_Ver_Publicaciones.png" height="640" width="328" >
