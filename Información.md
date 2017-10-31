@@ -8,6 +8,7 @@
 
   ### Descripción: 
 >Estudiante de ingeniería de sistemas décimo semestre
+
 >Énfasis en Construcción de Software.
 ---
 ## Cristian David Piñeros Gallego ([crispineros](https://github.com/crispineros))
