@@ -15,6 +15,7 @@
 
   ### Descripción:
 >Estudiante de ingeniería de sistemas décimo semestre
+
 >Énfasis en Construcción de Software.
 ---
 
@@ -22,12 +23,14 @@
 
   ### Descripción:
 >Estudiante de ingeniería de sistemas décimo semestre
+
 >Énfasis en Construcción de Software.
 ---
 ## Juan Felipe Chaparro Quintero ([felipechaparro](https://github.com/felipechaparro))
 
   ### Descripción:
->Estudiante de Ingeniería de Sistemas e Ingenieria Industrial.
+>Estudiante de Ingeniería de Sistemas e Ingenieria Industrial
+
 >Énfasis en Construcción de Software y Logística
 ---
 
