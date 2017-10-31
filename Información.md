@@ -6,19 +6,19 @@
 
 ## Miguel Fernando Urquijo Gómez ([mikef123](https://github.com/mikef123))
 
-  ### Descripción:
->
+  ### Descripción: Estudiante de ingeniería de sistemas décimo semestre
+>Énfasis en Construcción de Software.
 ---
 ## Cristian David Piñeros Gallego ([crispineros](https://github.com/crispineros))
 
-  ### Descripción:
->
+  ### Descripción:Estudiante de ingeniería de sistemas décimo semestre
+>Énfasis en Construcción de Software.
 ---
 
 ## Jhonan Espejo ([jhonan18](https://github.com/jhonan18))
 
   ### Descripción:
->Estudiante de Ingeniería de Sistemas 10mo semestre.
+>Estudiante de ingeniería de sistemas décimo semestre
 
 >Énfasis en Construcción de Software.
 ---
