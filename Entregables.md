@@ -2,7 +2,7 @@
 ## Diagrama de clases
  ![](http://img.fenixzone.net/i/yrvdBsa.png)
 ## Diagrama de casos de uso
- ![](http://img.fenixzone.net/i/bCULc9W.png)
+ ![](https://yuml.me/0a88d679.png)
 ## Diagrama de clases (con nuestra propuesta)
  ![](http://img.fenixzone.net/i/VbKof9D.png)
 ## Diagrama de casos de uso (Nuestra Propuesta)
