@@ -4,7 +4,7 @@
 ## Diagrama de casos de uso
  ![](https://yuml.me/0a88d679.png)
 ## Diagrama de clases (con nuestra propuesta)
- ![](http://img.fenixzone.net/i/br5othz.png)
+ ![](http://img.fenixzone.net/i/mzPKqdI.png)
 ## Diagrama de casos de uso (Nuestra Propuesta)
  ![](https://yuml.me/71777f4d.png)
 ## Presentación
