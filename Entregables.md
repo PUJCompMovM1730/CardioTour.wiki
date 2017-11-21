@@ -6,7 +6,7 @@
 ## Diagrama de clases (con nuestra propuesta)
  ![](http://img.fenixzone.net/i/mzPKqdI.png)
 ## Diagrama de casos de uso (Nuestra Propuesta)
- ![](https://yuml.me/71777f4d.png)
+ ![](http://img.fenixzone.net/i/Dqpb8Ld.png)
 ## Presentación
  https://github.com/PUJCompMovM1730/CardioTour/blob/master/Movilo%20-%20Primera%20Presentaci%C3%B3n.pdf
 ## Presentación Entrega 2
