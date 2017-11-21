@@ -12,4 +12,5 @@
 ## Presentación Entrega 2
  https://github.com/PUJCompMovM1730/CardioTour/blob/master/Movil%20-%20Segunda%20Presentacion.pdf
 ## Documentación Entrega 2
- https://drive.google.com/open?id=0B8SGKlh0XEdPVy1obnNJdHVLeVE
+ https://github.com/PUJCompMovM1730/CardioTour/blob/master/Documentaci%C3%B3n%20proyecto%202.docx
+## Presentación Final
