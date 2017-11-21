@@ -10,6 +10,6 @@
 ## Presentación
  https://github.com/PUJCompMovM1730/CardioTour/blob/master/Movilo%20-%20Primera%20Presentaci%C3%B3n.pdf
 ## Presentación Entrega 2
- https://drive.google.com/open?id=1Uv3iJ2mNWSsBaaCvGLftfMDKlWW4vZMHcMzK8pnr86M
+ https://github.com/PUJCompMovM1730/CardioTour/blob/master/Movil%20-%20Segunda%20Presentacion.pdf
 ## Documentación Entrega 2
  https://drive.google.com/open?id=0B8SGKlh0XEdPVy1obnNJdHVLeVE
