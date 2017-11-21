@@ -5,7 +5,7 @@
 # Integrantes
 
 ## Miguel Fernando Urquijo Gómez ([mikef123](https://github.com/mikef123))
-
+![](http://img.fenixzone.net/i/1qAzXbo.jpeg)
   ### Descripción: 
 >Estudiante de ingeniería de sistemas décimo semestre
 
