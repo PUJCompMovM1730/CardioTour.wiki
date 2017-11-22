@@ -14,3 +14,4 @@
 ## Documentación Entrega 2
  https://github.com/PUJCompMovM1730/CardioTour/blob/master/Documentaci%C3%B3n%20proyecto%202.docx
 ## Presentación Final
+ https://github.com/PUJCompMovM1730/CardioTour/blob/master/Presentaci%C3%B3n%20Final.pdf
